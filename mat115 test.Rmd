@@ -1,0 +1,12 @@
+---
+title: "mat115 test"
+output: pdf_document
+date: "2025-10-02"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
